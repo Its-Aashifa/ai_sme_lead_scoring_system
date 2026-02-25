@@ -1,0 +1,16 @@
+lead_id,company_name,industry,source,campaign_name,engagement_score,website_visits,email_opens,followups,budget_range,decision_maker,days_since_contact,converted
+1,TechCorp,Software,Referral,Q1 Campaign,92,15,8,5,High,Yes,2,1
+2,RetailPlus,Retail,Website,Q1 Campaign,78,10,5,3,Medium,Yes,5,1
+3,FinanceHub,Finance,Referral,Q2 Campaign,88,12,7,4,High,Yes,3,1
+4,SmallBiz,Manufacturing,Ads,Q1 Campaign,35,2,1,1,Low,No,20,0
+5,GrowthCo,Marketing,Website,Q2 Campaign,65,7,4,2,Medium,No,8,0
+6,EnterpriseLtd,Logistics,Referral,Q3 Campaign,95,18,10,6,High,Yes,1,1
+7,StartupX,Technology,Social,Q2 Campaign,45,3,2,1,Low,No,15,0
+8,MegaCorp,Finance,Referral,Q3 Campaign,85,11,6,4,High,Yes,4,1
+9,LocalShop,Retail,Ads,Q1 Campaign,28,1,0,0,Low,No,30,0
+10,CloudBase,Software,Website,Q3 Campaign,72,9,5,3,Medium,Yes,6,1
+11,ManufactureIT,Manufacturing,Ads,Q2 Campaign,40,2,1,1,Low,No,18,0
+12,ConsultPro,Consulting,Referral,Q3 Campaign,90,14,8,5,High,Yes,2,1
+13,MediaGroup,Media,Social,Q1 Campaign,55,5,3,2,Medium,No,12,0
+14,HealthPlus,Healthcare,Website,Q2 Campaign,70,8,4,3,Medium,Yes,7,0
+15,EduTech,Education,Referral,Q3 Campaign,82,10,6,4,High,Yes,5,1
